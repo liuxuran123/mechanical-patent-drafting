@@ -1,0 +1,7 @@
+interface:
+  display_name: "机械专利撰写"
+  short_description: "分析、起草和审校机械发明专利文本"
+  default_prompt: "Use $mechanical-patent-drafting to analyze a mechanical invention and draft Chinese patent claims."
+
+policy:
+  allow_implicit_invocation: true
